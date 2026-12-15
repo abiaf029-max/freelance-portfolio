@@ -1,52 +1,71 @@
-# Developer portfolio
+# Developer Portfolio
 
-## Run in VS Code
-1. Install Node.js (current LTS) and VS Code.
-2. Unzip, then File > Open Folder > `portfolio`.
-3. Terminal > New Terminal:
+My personal developer portfolio, showcasing my skills, projects, and services in Python and C++.
 
-    npm install
-    npm run dev
+## About
 
-4. Open the address shown (usually http://localhost:5173).
-Production build: `npm run build`, then `npm run preview`.
+I am a developer building practical software projects and improving my programming skills through hands-on work.
 
-## Customise
-- Name, email, WhatsApp, GitHub, LinkedIn: `src/data.js` (`profile`).
-- Also replace `[Your Name]` in `index.html` (title and meta tags).
-- Projects, services, skill levels: `src/data.js`.
-- About text: `src/components/About.jsx`. Colours: `src/index.css`.
+This portfolio presents my projects, technical skills, and ways to contact me.
 
-## Make the contact form deliver
-Create a free form at formspree.io (check its current free limits) and paste
-the endpoint into `profile.formEndpoint`. Send yourself a test message.
+## Technologies
 
-## Connect GitHub projects
-1. Create an empty repository on GitHub for each project.
-2. In that project's folder:
+- Python
+- C++
+- HTML
+- CSS
+- JavaScript
+- React
+- Vite
+- Git and GitHub
 
-    git init
-    git add .
-    git commit -m "First version"
-    git branch -M main
-    git remote add origin https://github.com/USERNAME/REPO.git
-    git push -u origin main
+## Run Locally
 
-3. Paste the URL into that project's `repo` in `src/data.js`.
-4. Update `status` only when it is true.
+### Requirements
 
-## Deploy free
-First push this portfolio to GitHub using the commands above.
+- Node.js
+- VS Code
 
-**Netlify:** Add new project > Import from GitHub > build command
-`npm run build`, publish directory `dist` > Deploy.
+### Installation
 
-**Cloudflare Pages:** connect the repository, preset Vite, same command and folder.
+1. Clone the repository:
 
-Vercel's free Hobby plan is for non-commercial use, so it is not suggested
-for a site that sells your services. Every later `git push` redeploys.
+```bash
+git clone https://github.com/abiaf029-max/freelance-portfolio.git
+```
 
-## Before sharing
-- [ ] No placeholders left (`[Your Name]`, `[Level]`, example email, zeros).
-- [ ] At least one project has real code and a README with screenshots.
-- [ ] Form tested, and site checked on your phone.
+2. Open the project folder:
+
+```bash
+cd freelance-portfolio
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL shown in your terminal (usually `http://localhost:5173`).
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+## Contact
+
+You can contact me through the contact form on my portfolio website.
+
+- GitHub: https://github.com/abiaf029-max
+
+## Project Status
+
+This portfolio is under development and will be updated as I complete more practical projects.
