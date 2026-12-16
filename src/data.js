@@ -18,29 +18,73 @@ export const services = [
   { title: 'Custom software', text: 'Small tools shaped around how you already work.', items: ['Small management systems', 'Calculators', 'Productivity tools', 'Basic business applications'] }
 ]
 
+
 // status: 'Planned', 'In progress' or 'Completed'. Paste a repo URL into repo.
+
 export const projects = [
-  { title: 'Smart Factory Job Scheduling Optimizer', lang: 'C++', status: 'In progress', repo: '',
+  {
+    title: 'Smart Factory Job Scheduling Optimizer',
+    lang: 'C++',
+    status: 'In progress',
+    repo: '',
     problem: 'Poor job ordering leaves machines idle and deadlines missed.',
     solution: 'A scheduler that ranks jobs and assigns them to available machines.',
     tech: ['C++', 'Heaps', 'Priority queues'],
-    features: ['Job scheduling', 'Machine allocation', 'Performance analysis'] },
-  { title: 'Python Weather Application', lang: 'Python', status: 'Planned', repo: '',
+    features: [
+      'Job scheduling',
+      'Machine allocation',
+      'Performance analysis'
+    ]
+  },
+
+  {
+    title: 'Python Weather Application',
+    lang: 'Python',
+    status: 'Planned',
+    repo: '',
     problem: 'Raw weather data is hard to read quickly.',
     solution: 'An app that fetches, processes and presents conditions clearly.',
     tech: ['Python', 'Data processing'],
-    features: ['Weather information', 'Processed summaries', 'User-friendly interface'] },
-  { title: 'Student Management System', lang: 'Python', status: 'Planned', repo: '',
+    features: [
+      'Weather information',
+      'Processed summaries',
+      'User-friendly interface'
+    ]
+  },
+
+  {
+    title: 'Student Management System',
+    lang: 'Python',
+    status: 'Planned',
+    repo: '',
     problem: 'Records kept in scattered sheets are easy to lose or duplicate.',
     solution: 'One structured place to manage every student record.',
     tech: ['Python', 'MySQL'],
-    features: ['Add, update and delete', 'Search', 'Structured storage'] },
-  { title: 'File Automation Tool', lang: 'Python', status: 'Planned', repo: '',
-    problem: 'Sorting downloads and folders by hand wastes time.',
-    solution: 'A tool that organises files into folders by rules.',
-    tech: ['Python', 'pathlib', 'shutil'],
-    features: ['File organisation', 'Folder management', 'Batch processing'] }
-]
+    features: [
+      'Add, update and delete',
+      'Search',
+      'Structured storage'
+    ]
+  },
+
+  {
+    title: 'Smart File Organizer',
+    lang: 'Python',
+    status: 'Completed',
+    repo: 'https://github.com/abiaf029-max/python-file-organizer',
+    problem: 'Manually sorting files into folders wastes time and makes file management difficult.',
+    solution: 'A desktop application that automatically organizes files into categories based on their extensions, with a preview and user confirmation before moving them.',
+    tech: ['Python', 'Tkinter', 'pathlib', 'shutil'],
+    features: [
+      'Automatic file categorization',
+      'Graphical folder selection',
+      'Preview before organizing',
+      'Duplicate filename protection',
+      'Activity log and organization summary',
+      'Error handling'
+    ]
+  }
+];
 
 // Replace [Level] with an honest one, e.g. 'Learning' or 'Comfortable'.
 export const skills = {
